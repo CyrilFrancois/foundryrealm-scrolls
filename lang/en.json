@@ -1,0 +1,73 @@
+{
+  "FRSCROLLS": {
+    "Button": "Craft a Scroll",
+    "Title": "Craft a Scroll: {actor}",
+    "Rank": "Scroll rank",
+    "RankOption": "Rank {rank} (item level {level}): {price} each",
+    "Search": "Find a spell",
+    "SearchHint": "type part of its name",
+    "Spell": "Spell",
+    "NoSpell": "— choose a spell —",
+    "OwnSpells": "On your sheet",
+    "Compendium": "Compendium",
+    "DropHint": "Or drop a spell here",
+    "Dropped": "Dropped: {name}",
+    "Quantity": "How many scrolls",
+    "Castings": "{quantity} casting(s) of {spell} at rank {rank} are supplied, from spell slots, by me or a caster present",
+    "Payment": "Payment",
+    "PayFull": "Pay the full price now ({price})",
+    "Free": "Free (GM's gift, no coins taken)",
+    "Coins": "Coins carried: {coins}",
+    "Craft": "Craft",
+    "Cancel": "Cancel",
+    "Rules": "A rank {rank} scroll is an item of level {level}; Craft DC {dc} (common spell); {batches} batch(es) of up to 4.",
+    "MissingBlock": "Cannot craft yet: {missing}.",
+    "MissingWarn": "Rules not met (allowed by the GM): {missing}.",
+    "FormulaYes": "formula known, 1 day",
+    "FormulaNo": "no formula, 2 days",
+    "Req": {
+      "Proficiency": "{rank} in Crafting",
+      "Feat": "the Magical Crafting feat",
+      "Level": "level {level} or higher"
+    },
+    "Chat": "{actor} crafts {quantity} × {item} in {days} day(s) of downtime and pays {price}.",
+    "ChatFree": "{actor} crafts {quantity} × {item} in {days} day(s) of downtime (given by the GM, nothing paid).",
+    "ChatFailure": "{actor} fails to craft the scrolls after {days} day(s); the raw materials are salvaged, nothing is paid.",
+    "ChatCritFailure": "{actor} fails badly after {days} day(s) and ruins {lost} of raw materials.",
+    "ChatRules": "Item level {level}, Craft DC {dc}; {batches} batch(es); {formula}, per batch.",
+    "Err": {
+      "NoSpell": "Choose a spell to put in the scroll.",
+      "Quantity": "The number of scrolls must be a whole number from 1 to 99.",
+      "BadSpell": "{spell} cannot go in a scroll (cantrip, focus spell or ritual).",
+      "RankTooLow": "{spell} has rank {base}: the scroll must be rank {base} or higher.",
+      "NotOwnSpell": "Only spells on the character's sheet may go in a scroll at this table (GM setting).",
+      "Prerequisites": "{actor} cannot craft this scroll yet: {missing}.",
+      "Castings": "Each scroll needs one casting of {spell} from a spell slot, by you or a caster present: tick the box once the {quantity} casting(s) are supplied.",
+      "Coins": "{actor} does not have {price}.",
+      "AddFailed": "The scrolls could not be added to the inventory; the coins were given back.",
+      "Busy": "A scroll is already being crafted for {actor}."
+    },
+    "Setting": {
+      "ownSpellsOnly": {
+        "Name": "Scrolls only from spells on the sheet",
+        "Hint": "When on, players may only put spells from their own sheet into a scroll. When off (default), they choose from the compendium too. The GM always may."
+      },
+      "enforce": {
+        "Name": "Enforce the crafting rules for players",
+        "Hint": "Item level up to the crafter's level, Crafting proficiency (master from item level 9, legendary from 17), the Magical Crafting feat, and the castings declared. The GM is never blocked."
+      },
+      "rollCheck": {
+        "Name": "Roll a Crafting check",
+        "Hint": "When on, the button rolls Crafting against the DC first: failure costs only the days, critical failure ruins 10% of the raw materials. When off (default), paying the full price crafts the scrolls."
+      }
+    },
+    "Loading": "Loading the compendium…",
+    "LoadFailed": "Compendium not available",
+    "AddToIntermission": "Add to the intermission",
+    "InterPayer": "In the intermission, paid by",
+    "PayReserve": "the team reserve",
+    "PayCharacter": "the character",
+    "InterHint": "« Add to the intermission » plans the scrolls with the Intermission module's own price, days and check. No coin moves now.",
+    "Planned": "Added to the intermission."
+  }
+}

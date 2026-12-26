@@ -1,0 +1,73 @@
+{
+  "FRSCROLLS": {
+    "Button": "Fabriquer un parchemin",
+    "Title": "Fabriquer un parchemin : {actor}",
+    "Rank": "Rang du parchemin",
+    "RankOption": "Rang {rank} (objet de niveau {level}) : {price} l'unité",
+    "Search": "Chercher un sort",
+    "SearchHint": "tapez une partie du nom",
+    "Spell": "Sort",
+    "NoSpell": "— choisir un sort —",
+    "OwnSpells": "Sur votre fiche",
+    "Compendium": "Compendium",
+    "DropHint": "Ou déposez un sort ici",
+    "Dropped": "Déposé : {name}",
+    "Quantity": "Nombre de parchemins",
+    "Castings": "{quantity} incantation(s) de {spell} au rang {rank} sont fournies, sur des emplacements de sort, par moi ou un lanceur présent",
+    "Payment": "Paiement",
+    "PayFull": "Payer le prix complet maintenant ({price})",
+    "Free": "Gratuit (cadeau du MJ, aucune pièce retirée)",
+    "Coins": "Pièces portées : {coins}",
+    "Craft": "Fabriquer",
+    "Cancel": "Annuler",
+    "Rules": "Un parchemin de rang {rank} est un objet de niveau {level} ; DD d'Artisanat {dc} (sort courant) ; {batches} lot(s) de 4 au plus.",
+    "MissingBlock": "Fabrication impossible pour l'instant : {missing}.",
+    "MissingWarn": "Règles non remplies (permis par le MJ) : {missing}.",
+    "FormulaYes": "formule connue, 1 jour",
+    "FormulaNo": "sans formule, 2 jours",
+    "Req": {
+      "Proficiency": "{rank} en Artisanat",
+      "Feat": "le don Artisanat magique",
+      "Level": "être au moins de niveau {level}"
+    },
+    "Chat": "{actor} fabrique {quantity} × {item} en {days} jour(s) d'intermède et paie {price}.",
+    "ChatFree": "{actor} fabrique {quantity} × {item} en {days} jour(s) d'intermède (offert par le MJ, rien n'est payé).",
+    "ChatFailure": "{actor} échoue à fabriquer les parchemins après {days} jour(s) ; les matériaux sont récupérés, rien n'est payé.",
+    "ChatCritFailure": "{actor} échoue gravement après {days} jour(s) et gâche {lost} de matériaux.",
+    "ChatRules": "Objet de niveau {level}, DD d'Artisanat {dc} ; {batches} lot(s) ; {formula}, par lot.",
+    "Err": {
+      "NoSpell": "Choisissez le sort à mettre dans le parchemin.",
+      "Quantity": "Le nombre de parchemins doit être un entier de 1 à 99.",
+      "BadSpell": "{spell} ne peut pas aller dans un parchemin (tour de magie, sort focalisé ou rituel).",
+      "RankTooLow": "{spell} est de rang {base} : le parchemin doit être de rang {base} ou plus.",
+      "NotOwnSpell": "À cette table, seuls les sorts de la fiche du personnage vont dans un parchemin (réglage du MJ).",
+      "Prerequisites": "{actor} ne peut pas encore fabriquer ce parchemin : {missing}.",
+      "Castings": "Chaque parchemin demande une incantation de {spell} sur un emplacement de sort, par vous ou un lanceur présent : cochez la case une fois les {quantity} incantation(s) fournies.",
+      "Coins": "{actor} n'a pas {price}.",
+      "AddFailed": "Les parchemins n'ont pas pu être ajoutés à l'inventaire ; les pièces ont été rendues.",
+      "Busy": "Un parchemin est déjà en cours de fabrication pour {actor}."
+    },
+    "Setting": {
+      "ownSpellsOnly": {
+        "Name": "Parchemins seulement avec les sorts de la fiche",
+        "Hint": "Activé, les joueurs ne mettent dans un parchemin que des sorts de leur fiche. Désactivé (par défaut), ils choisissent aussi dans le compendium. Le MJ le peut toujours."
+      },
+      "enforce": {
+        "Name": "Appliquer les règles de fabrication aux joueurs",
+        "Hint": "Niveau de l'objet au plus celui de l'artisan, maîtrise d'Artisanat (maître dès le niveau 9, légendaire dès 17), le don Artisanat magique, et les incantations déclarées. Le MJ n'est jamais bloqué."
+      },
+      "rollCheck": {
+        "Name": "Lancer un test d'Artisanat",
+        "Hint": "Activé, le bouton lance d'abord l'Artisanat contre le DD : un échec ne coûte que les jours, un échec critique gâche 10 % des matériaux. Désactivé (par défaut), payer le prix complet fabrique les parchemins."
+      }
+    },
+    "Loading": "Chargement du compendium…",
+    "LoadFailed": "Compendium indisponible",
+    "AddToIntermission": "Ajouter à l'intermission",
+    "InterPayer": "Dans l'intermission, payé par",
+    "PayReserve": "la réserve de l'équipe",
+    "PayCharacter": "le personnage",
+    "InterHint": "« Ajouter à l'intermission » prévoit les parchemins avec le prix, les jours et le test du module Intermission. Aucune pièce ne bouge maintenant.",
+    "Planned": "Ajouté à l'intermission."
+  }
+}
