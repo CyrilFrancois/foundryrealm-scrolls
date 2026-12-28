@@ -4,21 +4,16 @@
     "Title": "Fabriquer un parchemin : {actor}",
     "Rank": "Rang du parchemin",
     "RankOption": "Rang {rank} (objet de niveau {level}) : {price} l'unité",
-    "Search": "Chercher un sort",
-    "SearchHint": "tapez une partie du nom",
+    "SearchHint": "Tapez les premières lettres d'un sort",
     "Spell": "Sort",
-    "NoSpell": "— choisir un sort —",
+    "NoSpell": "Choisissez un sort ci-dessus.",
     "OwnSpells": "Sur votre fiche",
-    "Compendium": "Compendium",
-    "DropHint": "Ou déposez un sort ici",
-    "Dropped": "Déposé : {name}",
     "Quantity": "Nombre de parchemins",
     "Castings": "{quantity} incantation(s) de {spell} au rang {rank} sont fournies, sur des emplacements de sort, par moi ou un lanceur présent",
     "Payment": "Paiement",
-    "PayFull": "Payer le prix complet maintenant ({price})",
-    "Free": "Gratuit (cadeau du MJ, aucune pièce retirée)",
+    "PayFull": "{price}, le prix complet",
+    "Free": "Un cadeau : aucune pièce prise",
     "Coins": "Pièces portées : {coins}",
-    "Craft": "Fabriquer",
     "Cancel": "Annuler",
     "Rules": "Un parchemin de rang {rank} est un objet de niveau {level} ; DD d'Artisanat {dc} (sort courant) ; {batches} lot(s) de 4 au plus.",
     "MissingBlock": "Fabrication impossible pour l'instant : {missing}.",
@@ -45,7 +40,9 @@
       "Castings": "Chaque parchemin demande une incantation de {spell} sur un emplacement de sort, par vous ou un lanceur présent : cochez la case une fois les {quantity} incantation(s) fournies.",
       "Coins": "{actor} n'a pas {price}.",
       "AddFailed": "Les parchemins n'ont pas pu être ajoutés à l'inventaire ; les pièces ont été rendues.",
-      "Busy": "Un parchemin est déjà en cours de fabrication pour {actor}."
+      "NeedsGM": "Seul le MJ actif fabrique tout de suite : demandez au MJ.",
+      "Cut": "La connexion a été coupée un instant : rechargez cette page (F5) avant de continuer.",
+      "Stopped": "La fabrication s'est arrêtée en route : ouvrez l'onglet Artisanat du personnage pour la finir."
     },
     "Setting": {
       "ownSpellsOnly": {
@@ -68,6 +65,48 @@
     "PayReserve": "la réserve de l'équipe",
     "PayCharacter": "le personnage",
     "InterHint": "« Ajouter à l'intermission » prévoit les parchemins avec le prix, les jours et le test du module Intermission. Aucune pièce ne bouge maintenant.",
-    "Planned": "Ajouté à l'intermission."
+    "Planned": "Ajouté à l'intermission.",
+    "NoSpellDrop": "Choisissez un sort ci-dessus, ou déposez-en un ici.",
+    "Chosen": "Choisi : {spell}, dans un parchemin de rang {rank}",
+    "RankShort": "Rang {rank}",
+    "TooHigh": "Au-dessus du rang que ce personnage peut mettre en parchemin",
+    "NoneFound": "Aucun sort n'a ce texte dans son nom.",
+    "Count": "{n} sorts",
+    "AskNow": "Fabriquer maintenant (demander au MJ)",
+    "CraftNow": "Fabriquer maintenant",
+    "AskHint": "Le MJ est consulté d'abord. Quand il accepte, les pièces sont payées et les parchemins vont dans l'inventaire.",
+    "Asked": "Demandé : le MJ répond, puis les parchemins vont dans l'inventaire.",
+    "AskedNoGM": "Demandé. Aucun MJ n'est connecté : la demande l'attend.",
+    "Waiting": "{n} demande(s) en attente du MJ",
+    "WaitingGM": "Répondre à {n} demande(s) de parchemins",
+    "Ask": {
+      "Title": "Parchemins à fabriquer : {actor}",
+      "Intro": "{actor} veut fabriquer des parchemins maintenant (demandé par {player}).",
+      "Price": "Prix",
+      "Days": "Temps",
+      "DaysValue": "{days} jour(s)",
+      "Yes": "Accepter : payer et fabriquer",
+      "No": "Refuser"
+    },
+    "Settle": {
+      "Title": "Parchemins interrompus : {actor}",
+      "Coins": "Le paiement a été interrompu. Regardez les pièces du personnage : ont-elles été prises ?",
+      "Scrolls": "Les pièces ont été payées, puis tout s'est arrêté. Regardez l'inventaire : les parchemins y sont-ils ?",
+      "Paid": "Prises : faire les parchemins",
+      "NotPaid": "Pas prises : abandonner la demande",
+      "There": "Ils y sont",
+      "NotThere": "Pas là : les ajouter",
+      "Back": "Les parchemins n'ont pas pu être ajoutés et les pièces allaient être rendues. Regardez les pièces du personnage : sont-elles revenues ?",
+      "Returned": "Elles sont revenues",
+      "NotReturned": "Pas revenues : les rendre"
+    },
+    "Said": {
+      "refused": "Le MJ n'accepte pas que {actor} fabrique {quantity} × {item} maintenant. Rien n'est payé.",
+      "short": "{actor} n'a pas les {price} pour {quantity} × {item}. Rien n'est payé.",
+      "changed": "La demande de {actor} a changé pendant que le MJ la lisait. Rien n'est payé : redemandez.",
+      "notTaken": "Aucune pièce n'a été prise à {actor} : {quantity} × {item} non fabriqué(s).",
+      "notAdded": "{quantity} × {item} n'ont pas pu être ajoutés à l'inventaire de {actor} : les pièces ont été rendues.",
+      "badSpell": "{quantity} × {item} : fabrication impossible pour {actor}. Rien n'est payé."
+    }
   }
 }

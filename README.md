@@ -2,8 +2,8 @@
 
 **Alpha, very much in progress.** It works, but expect rough edges, and keep it out of a world you care about. Foundry VTT 14 and Pathfinder 2e 8.7.2 or later. English and French.
 
-A « Craft a Scroll » button on the character sheet's Crafting tab: choose the rank, pick the spell, pay, and the scroll
-holding that spell is in the inventory.
+A « Craft a Scroll » button on the character sheet's Crafting tab: choose the rank, pick the spell from
+a searchable grid, and once the GM agrees it is paid and the scroll holding that spell is in the inventory.
 
 **[Try it step by step](https://cyrilfrancois.github.io/foundryrealm/quickstart.html#scroll)** · [Roadmap](https://github.com/CyrilFrancois/foundryrealm/blob/main/ROADMAP.md)
 
@@ -23,6 +23,10 @@ they are optional, untick them if you do not want them. Try it in a separate tes
 proposés sont facultatifs. À essayer d'abord dans un monde à part.
 
 ## What it does
+- Spells show as cards, four a row, with rank, traditions and price; typing the first letters filters them at once,
+  accents or not.
+- A player asks, the active GM gets a prompt with the spell, the count, the price and the days. Only a yes takes the
+  coins and makes the scrolls. With no GM connected the request waits for one.
 - Uses the pf2e system's own scroll items and prices, and posts the days and coins to the chat.
 - For players it asks for the Magical Crafting feat, the right proficiency and level, and the castings. The GM is never
   blocked and can give scrolls for free.
@@ -38,8 +42,11 @@ module's price, days and check. For now the two prices differ: « Craft » takes
 half of it with a check.
 
 ## Known limits
-- The search field narrows a drop-down list, which is easy to miss: open the list after typing.
-- Crafting at once does not ask the GM first.
+- After the connection was cut, even briefly, the GM must reload the page before crafting; the GM is told so.
+
+## For macros
+`game.modules.get("foundryrealm-scrolls").api`: `askScroll(actor, choice)` for anyone who owns the actor,
+`craftScroll(actor, choice)` for the active GM only (it no longer works for a player), `openDialog(actor)`.
 
 ## Licence
 MIT, see `LICENSE`.

@@ -43,7 +43,8 @@
     "scripts/main.js"
   ],
   "styles": [
-    "styles/scrolls.css"
+    "styles/scrolls.css",
+    "styles/spells.css"
   ],
   "languages": [
     {

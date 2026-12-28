@@ -4,21 +4,16 @@
     "Title": "Craft a Scroll: {actor}",
     "Rank": "Scroll rank",
     "RankOption": "Rank {rank} (item level {level}): {price} each",
-    "Search": "Find a spell",
-    "SearchHint": "type part of its name",
+    "SearchHint": "Type the first letters of a spell",
     "Spell": "Spell",
-    "NoSpell": "— choose a spell —",
+    "NoSpell": "Choose a spell above.",
     "OwnSpells": "On your sheet",
-    "Compendium": "Compendium",
-    "DropHint": "Or drop a spell here",
-    "Dropped": "Dropped: {name}",
     "Quantity": "How many scrolls",
     "Castings": "{quantity} casting(s) of {spell} at rank {rank} are supplied, from spell slots, by me or a caster present",
     "Payment": "Payment",
-    "PayFull": "Pay the full price now ({price})",
-    "Free": "Free (GM's gift, no coins taken)",
+    "PayFull": "{price}, the full price",
+    "Free": "A gift: no coins taken",
     "Coins": "Coins carried: {coins}",
-    "Craft": "Craft",
     "Cancel": "Cancel",
     "Rules": "A rank {rank} scroll is an item of level {level}; Craft DC {dc} (common spell); {batches} batch(es) of up to 4.",
     "MissingBlock": "Cannot craft yet: {missing}.",
@@ -45,7 +40,9 @@
       "Castings": "Each scroll needs one casting of {spell} from a spell slot, by you or a caster present: tick the box once the {quantity} casting(s) are supplied.",
       "Coins": "{actor} does not have {price}.",
       "AddFailed": "The scrolls could not be added to the inventory; the coins were given back.",
-      "Busy": "A scroll is already being crafted for {actor}."
+      "NeedsGM": "Only the active GM crafts at once: ask the GM.",
+      "Cut": "The connection was cut for a moment: reload this page (F5) before going on.",
+      "Stopped": "Crafting stopped halfway: open the character's Crafting tab to finish it."
     },
     "Setting": {
       "ownSpellsOnly": {
@@ -68,6 +65,48 @@
     "PayReserve": "the team reserve",
     "PayCharacter": "the character",
     "InterHint": "« Add to the intermission » plans the scrolls with the Intermission module's own price, days and check. No coin moves now.",
-    "Planned": "Added to the intermission."
+    "Planned": "Added to the intermission.",
+    "NoSpellDrop": "Choose a spell above, or drop one here.",
+    "Chosen": "Chosen: {spell}, in a rank {rank} scroll",
+    "RankShort": "Rank {rank}",
+    "TooHigh": "Above the rank this character can put in a scroll",
+    "NoneFound": "No spell has this in its name.",
+    "Count": "{n} spells",
+    "AskNow": "Craft now (ask the GM)",
+    "CraftNow": "Craft now",
+    "AskHint": "The GM is asked first. When the GM agrees, the coins are paid and the scrolls go in the inventory.",
+    "Asked": "Asked: the GM answers, then the scrolls go in the inventory.",
+    "AskedNoGM": "Asked. No GM is connected: the request waits for one.",
+    "Waiting": "{n} request(s) waiting for the GM",
+    "WaitingGM": "Answer {n} waiting scroll request(s)",
+    "Ask": {
+      "Title": "Scrolls to craft: {actor}",
+      "Intro": "{actor} wants to craft scrolls now (asked by {player}).",
+      "Price": "Price",
+      "Days": "Time",
+      "DaysValue": "{days} day(s)",
+      "Yes": "Agree: pay and craft",
+      "No": "Refuse"
+    },
+    "Settle": {
+      "Title": "Scrolls stopped halfway: {actor}",
+      "Coins": "The payment was interrupted. Look at the character's coins: were they taken?",
+      "Scrolls": "The coins were paid, then it was interrupted. Look at the inventory: are the scrolls there?",
+      "Paid": "Taken: make the scrolls",
+      "NotPaid": "Not taken: drop the request",
+      "There": "They are there",
+      "NotThere": "Not there: add them",
+      "Back": "The scrolls could not be added and the coins were on their way back. Look at the character's coins: did they come back?",
+      "Returned": "They came back",
+      "NotReturned": "Not back: give them back"
+    },
+    "Said": {
+      "refused": "The GM does not agree to {actor} crafting {quantity} × {item} now. Nothing is paid.",
+      "short": "{actor} does not have the {price} for {quantity} × {item}. Nothing is paid.",
+      "changed": "The request of {actor} changed while the GM was reading it. Nothing is paid: ask again.",
+      "notTaken": "No coin was taken from {actor}: {quantity} × {item} not made.",
+      "notAdded": "{quantity} × {item} could not be added to the inventory of {actor}: the coins were given back.",
+      "badSpell": "{quantity} × {item} cannot be made for {actor}. Nothing is paid."
+    }
   }
 }

@@ -1,4 +1,14 @@
-.foundryrealm-scrolls-button { margin: 4px 0 8px; width: auto; padding: 2px 10px; }
-.foundryrealm-scrolls .frscrolls-drop { border: 1px dashed var(--color-border, #888); border-radius: 4px; padding: 6px; text-align: center; margin: 4px 0; font-style: italic; }
-.foundryrealm-scrolls .frscrolls-rules { font-size: 0.9em; opacity: 0.85; }
-.foundryrealm-scrolls fieldset label { display: block; }
+/* Foundry's own theme colours and form classes do the rest. */
+.foundryrealm-scrolls-button { margin: 0 0 8px; width: 100%; }
+.foundryrealm-scrolls-waiting { margin: 0 0 8px; width: 100%; text-align: center; }
+.frscrolls { display: flex; flex-direction: column; gap: 8px; }
+.frscrolls p { margin: 0; }
+.frscrolls .frscrolls-chosen { font-weight: 600; padding: 6px 8px; border: 1px dashed var(--color-fieldset-border, var(--color-border)); border-radius: 4px; text-align: center; }
+.frscrolls .frscrolls-castings { display: flex; align-items: center; gap: 8px; }
+.frscrolls .frscrolls-castings input { flex: none; }
+.frscrolls .frscrolls-pay { display: flex; align-items: baseline; gap: 6px; }
+.frscrolls .frscrolls-missing { color: var(--frscrolls-missing, #a80000); font-weight: 600; }
+.frscrolls .frscrolls-missing:empty { display: none; }
+.theme-light { --frscrolls-missing: #a80000; }
+.theme-dark { --frscrolls-missing: #ff8a80; }
+.foundryrealm-scrolls-ask .form-group > label { line-height: 1.3; flex: 0 0 45%; }

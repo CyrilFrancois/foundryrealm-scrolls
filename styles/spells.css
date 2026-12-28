@@ -1,0 +1,21 @@
+/* The spell picker, on Foundry's own theme colours. The same file is in the Craft a Scroll and the Intermission modules. */
+.fr-spells { display: flex; flex-direction: column; gap: 6px; }
+.fr-spells .fr-spell-search { display: flex; align-items: center; gap: 8px; }
+.fr-spells .fr-spell-search input { flex: 1; }
+.fr-spells .fr-spell-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 86px; gap: 6px; height: 370px; overflow-y: auto; scrollbar-gutter: stable; padding: 3px; }
+.fr-spells button.fr-spell { display: grid; grid-template: "img name name" 1fr "img rank price" 18px / 34px minmax(0, 1fr) auto; gap: 2px 6px; align-items: center; width: 100%; height: 100%; min-height: 0; margin: 0; padding: 5px 6px; text-align: start; line-height: 1.15; white-space: normal; overflow: hidden; position: relative;
+  color: var(--color-text-primary); background: var(--input-background-color, transparent); border: 1px solid color-mix(in srgb, var(--color-text-primary) 35%, transparent); border-radius: 4px; }
+.fr-spells button.fr-spell:hover:not(:disabled), .fr-spells button.fr-spell:focus-visible { border-color: var(--color-warm-2, currentcolor); box-shadow: 0 0 6px var(--color-shadow-primary, currentcolor); }
+.fr-spells button.fr-spell[aria-pressed="true"] { outline: 2px solid var(--color-warm-2, currentcolor); outline-offset: 0; }
+.fr-spells button.fr-spell:disabled { opacity: .5; }
+.fr-spells .fr-spell img { border: 0; }
+.fr-spells .fr-spell-img { grid-area: img; align-self: start; width: 34px; height: 34px; object-fit: cover; border-radius: 3px; }
+.fr-spells .fr-spell-name { grid-area: name; align-self: start; font-weight: 600; font-size: 13px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.fr-spells .fr-spell-name i { font-size: 10px; opacity: .8; }
+.fr-spells .fr-spell-rank { grid-area: rank; font-size: 12px; white-space: nowrap; }
+.fr-spells .fr-spell-traditions { position: absolute; left: 6px; bottom: 5px; width: 34px; display: flex; flex-wrap: wrap; gap: 1px; }
+.fr-spells .fr-spell-traditions img { width: 16px; height: 16px; border-radius: 2px; }
+.fr-spells .fr-spell-price { grid-area: price; display: inline-flex; align-items: center; gap: 3px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.fr-spells .fr-spell-price img { width: 14px; height: 14px; border-radius: 50%; }
+.fr-spells .fr-spell-none { grid-column: 1 / -1; }
+.fr-spells .fr-spell-count { margin: 0; font-size: 12px; color: var(--color-text-secondary); }
